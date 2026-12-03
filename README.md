@@ -67,29 +67,29 @@ To help you fill in this file, you can read the example files that led to the at
 ### Terminal display
 Once the MILP model is optimized, if it is feasible the parameters of the attack are displayed in the terminal as follows :
 
---- UPPER/LOWER part parameters ---
+--- UPPER/LOWER part parameters --- \
 size : number of rounds covered by the upper/lower part. \
-key : number of key bits guessed in the upper/lower part. 
-state test : number of state bits guessed (state-test) in the upper/lower part.
-filtered state test : number of state-tests of the upper/lower part that can be filtered in the match (almost linear).
-proba key rec : number of probabilistic cancellations in the upper/lower part.
-memory : memory complexity of the upper/lower part.
-complexity : time complexity of computing the upper/lower part (in encryption units).
-
---- MATCH and Structure parameters ---
-structure_size : number of rounds covered by the structure.
-fix number : number of fixed elements (F) inside the structure.
-fix_on_first_round : number of fixed elements (F) in the plaintext (first state of the structure) (used for the data improvements).
-filtered differences : number of differences filtered in the structure during the match.
-key quantity : total number of subkey bits recovered during the attack (key guesses, filtered state-tests and structure differences).
-complexity match : time complexity of the match step (in encryption units).
-
-number of rounds attacked : total number of rounds attacked.
-time of encryption : time complexity of the attack in encryption-equivalent operations (upper + lower + match phases).
-non-free memory-access complexity : time cost of accessing the memory during the attack (only shown when non_free_access_model = 1).
-final time complexity : total time complexity including the memory-access cost (only shown when non_free_access_model = 1).
-memory complexity : memory complexity of the attack.
-data complexity : data complexity of the attack.
+key : number of key bits guessed in the upper/lower part. \
+state test : number of state bits guessed (state-test) in the upper/lower part. \
+filtered state test : number of state-tests of the upper/lower part that can be filtered in the match (almost linear). \
+proba key rec : number of probabilistic cancellations in the upper/lower part. \
+memory : memory complexity of the upper/lower part. \
+complexity : time complexity of computing the upper/lower part (in encryption units). \
+\
+--- MATCH and Structure parameters --- \
+structure_size : number of rounds covered by the structure. \
+fix number : number of fixed elements (F) inside the structure. \
+fix_on_first_round : number of fixed elements (F) in the plaintext (first state of the structure) (used for the data improvements). \
+filtered differences : number of differences filtered in the structure during the match. \
+key quantity : total number of subkey bits recovered during the attack (key guesses, filtered state-tests and structure differences). \
+complexity match : time complexity of the match step (in encryption units). \
+ \
+number of rounds attacked : total number of rounds attacked. \
+time of encryption : time complexity of the attack in encryption-equivalent operations (upper + lower + match phases). \
+non-free memory-access complexity : time cost of accessing the memory during the attack (only shown when non_free_access_model = 1). \
+final time complexity : total time complexity including the memory-access cost (only shown when non_free_access_model = 1). \
+memory complexity : memory complexity of the attack. \
+data complexity : data complexity of the attack. \
 
 
 ### Version requirement :
