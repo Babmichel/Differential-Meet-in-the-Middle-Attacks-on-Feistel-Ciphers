@@ -68,8 +68,8 @@ To help you fill in this file, you can read the example files that led to the at
 Once the MILP model is optimized, if it is feasible the parameters of the attack are displayed in the terminal as follows :
 
 --- UPPER/LOWER part parameters ---
-size : number of rounds covered by the upper/lower part.
-key : number of key bits guessed in the upper/lower part.
+size : number of rounds covered by the upper/lower part. \
+key : number of key bits guessed in the upper/lower part. 
 state test : number of state bits guessed (state-test) in the upper/lower part.
 filtered state test : number of state-tests of the upper/lower part that can be filtered in the match (almost linear).
 proba key rec : number of probabilistic cancellations in the upper/lower part.
